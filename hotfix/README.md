@@ -21,4 +21,4 @@ Rules:
 
 | Hotfix | Engine patch that contains it |
 | --- | --- |
-| `001-blink-common-ungoogled-switches-dep.patch` | `extra/fingerprint/002-user-agent-fingerprint.patch` |
+| `002-profile-icon-font-size.patch` | `extra/facet/008-profile-label-and-icon.patch` (engine 6630dd69; trees built from 6edbc616, such as run 45079802132, lack it) |
