@@ -133,7 +133,24 @@ def _apply_hotfixes(source_tree):
 # is "true"; the stage action then keeps the tree and ends the run
 _PREFLIGHT_ONLY_EXIT_CODE = 125
 
-_PREFLIGHT_PATCH_DIRS = ('extra/fingerprint/', 'extra/facet/')
+_PREFLIGHT_PATCH_DIRS = ('extra/fingerprint/', 'extra/facet/', 'extra/serafim80/')
+# Files that are back to upstream code because their ungoogled patches were dropped
+# (or that our flags switch on): compile them first as well.
+_PREFLIGHT_EXTRA_SOURCES = (
+    'gen/third_party/blink/renderer/bindings/core/v8/v8_element.cc',
+    '../../components/google/core/common/google_util.cc',
+    '../../components/variations/net/variations_http_headers.cc',
+    '../../components/variations/service/variations_service.cc',
+    '../../chrome/common/google_url_loader_throttle.cc',
+    '../../content/browser/preloading/prefetch/prefetch_resource_request_utils.cc',
+    '../../net/base/url_util.cc',
+    '../../components/page_load_metrics/google/browser/google_url_util.cc',
+    '../../components/search_engines/template_url.cc',
+    '../../chrome/browser/glic/glic_user_status_request.cc',
+    '../../chrome/browser/ui/webui/suggest_internals/suggest_internals_handler.cc',
+    '../../content/browser/webauth/webauth_request_security_checker_impl.cc',
+    '../../services/network/mdns_responder.cc',
+)
 _PREFLIGHT_MARKER = Path('out', 'Default', 'facet_preflight.done')
 
 
@@ -163,6 +180,7 @@ def _preflight_sources():
                 continue
             if path not in sources:
                 sources.append(path)
+    sources.extend(path for path in _PREFLIGHT_EXTRA_SOURCES if path not in sources)
     return sources
 
 

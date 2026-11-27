@@ -2602,7 +2602,6 @@ chrome/common/extensions/permissions/permission_set_unittest.cc
 chrome/common/extensions/permissions/permissions_data_unittest.cc
 chrome/common/extensions/permissions/settings_override_permission_unittest.cc
 chrome/common/extensions/sync_type_unittest.cc
-chrome/common/google_url_loader_throttle.cc
 chrome/common/google_url_loader_throttle_unittest.cc
 chrome/common/importer/firefox_importer_utils.cc
 chrome/common/net/x509_certificate_model_unittest.cc
@@ -3349,7 +3348,6 @@ components/gcm_driver/gcm_driver.cc
 components/global_media_controls/public/media_session_notification_item_unittest.cc
 components/global_media_controls/public/views/chapter_item_view_unittest.cc
 components/global_media_controls/public/views/media_item_ui_detailed_view_unittest.cc
-components/google/core/common/google_util.cc
 components/google/core/common/google_util_unittest.cc
 components/guest_view/browser/guest_view_base.h
 components/gwp_asan/client/extreme_lightweight_detector_malloc_shims.cc
@@ -4422,7 +4420,6 @@ components/variations/service/safe_seed_manager.cc
 components/variations/service/safe_seed_manager.h
 components/variations/variations_murmur_hash.h
 components/variations/variations_seed_processor.cc
-components/variations/variations_url_constants.cc
 components/vector_icons/PRESUBMIT.py
 components/visited_url_ranking/internal/history_url_visit_data_fetcher_unittest.cc
 components/visited_url_ranking/internal/session_url_visit_data_fetcher_unittest.cc
@@ -4687,8 +4684,6 @@ content/browser/webauth/authenticator_impl_unittest.cc
 content/browser/webauth/authenticator_impl_unittest_test_base.h
 content/browser/webauth/authenticator_mojom_traits_unittest.cc
 content/browser/webauth/authenticator_test_base.h
-content/browser/webauth/webauth_request_security_checker_impl.cc
-content/browser/webauth/webauth_request_security_checker_impl.h
 content/browser/webauth/webauth_request_security_checker_impl_unittest.cc
 content/browser/webid/delegation/jwt_signer_unittest.cc
 content/browser/webid/idp_network_request_manager_unittest.cc
@@ -5196,7 +5191,6 @@ net/base/scheme_host_port_matcher_rule.cc
 net/base/scheme_host_port_matcher_rule.h
 net/base/scheme_host_port_matcher_rule_unittest.cc
 net/base/scheme_host_port_matcher_unittest.cc
-net/base/url_util.cc
 net/base/url_util_unittest.cc
 net/cert/cert_verify_proc_unittest.cc
 net/cert/internal/system_trust_store.h
