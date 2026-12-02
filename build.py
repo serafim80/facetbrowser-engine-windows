@@ -150,6 +150,8 @@ _PREFLIGHT_EXTRA_SOURCES = (
     '../../chrome/browser/ui/webui/suggest_internals/suggest_internals_handler.cc',
     '../../content/browser/webauth/webauth_request_security_checker_impl.cc',
     '../../services/network/mdns_responder.cc',
+    '../../components/search_engines/ai_mode_button_service.cc',
+    '../../components/search_engines/template_url_starter_pack_data.cc',
 )
 _PREFLIGHT_MARKER = Path('out', 'Default', 'facet_preflight.done')
 

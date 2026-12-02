@@ -4133,7 +4133,6 @@ components/saved_tab_groups/public/utils_unittest.cc
 components/saved_tab_groups/test_support/saved_tab_group_test_utils.cc
 components/search/search_unittest.cc
 components/search_engines/PRESUBMIT.py
-components/search_engines/ai_mode_button_service.cc
 components/search_engines/ai_mode_button_service_unittest.cc
 components/search_engines/android/template_url_service_android_unittest.cc
 components/search_engines/choice_made_location.h
@@ -4147,7 +4146,6 @@ components/search_engines/template_url_prepopulate_data_unittest.cc
 components/search_engines/template_url_service.cc
 components/search_engines/template_url_service_unittest.cc
 components/search_engines/template_url_service_util_unittest.cc
-components/search_engines/template_url_starter_pack_data.cc
 components/search_engines/template_url_unittest.cc
 components/search_engines/ui_utils_unittest.cc
 components/search_engines/util.cc
